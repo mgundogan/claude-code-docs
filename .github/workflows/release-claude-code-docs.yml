@@ -1,0 +1,121 @@
+# .github/workflows/release-claude-code-docs.yml
+#
+# Mirrors the official Claude Code docs (code.claude.com/docs) and publishes
+# them as GitHub Release assets, so they can be fetched through a proxy that
+# only allows release downloads.
+#
+# Stable download URLs (always the newest release):
+#   https://github.com/mgundogan/claude-code-docs/releases/latest/download/claude-code-docs.zip
+#   https://github.com/mgundogan/claude-code-docs/releases/latest/download/llms-full.txt
+#   https://github.com/mgundogan/claude-code-docs/releases/latest/download/SHA256SUMS
+#
+# A release is only cut when the content changed. The content hash is
+# committed to the repo, which doubles as "repository activity" so GitHub
+# does not auto-disable the schedule after 60 idle days.
+
+name: Release Claude Code docs
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-claude-code-docs
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch docs
+        run: |
+          set -euo pipefail
+          BASE="https://code.claude.com/docs"
+          rm -rf out && mkdir -p out/docs
+
+          curl -fsSL --retry 3 "$BASE/llms.txt"      -o out/llms.txt
+          curl -fsSL --retry 3 "$BASE/llms-full.txt" -o out/llms-full.txt
+
+          grep -oE "https://code\.claude\.com/docs/[^)[:space:]]+\.md" out/llms.txt \
+            | sort -u > urls.txt
+          echo "Pages listed: $(wc -l < urls.txt)"
+
+          fails=0
+          while read -r url; do
+            rel="${url#"$BASE"/}"
+            mkdir -p "out/docs/$(dirname "$rel")"
+            if ! curl -fsSL --retry 3 "$url" -o "out/docs/$rel"; then
+              echo "::warning::failed $url"
+              rm -f "out/docs/$rel"
+              fails=$((fails + 1))
+            fi
+          done < urls.txt
+
+          echo "Failed pages: $fails"
+          if [ "$fails" -gt 10 ]; then
+            echo "::error::too many failed pages, not releasing"
+            exit 1
+          fi
+
+      - name: Detect changes
+        id: diff
+        run: |
+          set -euo pipefail
+          (cd out/docs && find . -type f -print0 | sort -z | xargs -0 sha256sum) > content.sha256.new
+          if [ -f content.sha256 ] && cmp -s content.sha256 content.sha256.new; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes since last release."
+          else
+            mv content.sha256.new content.sha256
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build assets
+        if: steps.diff.outputs.changed == 'true'
+        id: build
+        run: |
+          set -euo pipefail
+          TAG="docs-$(date -u +%Y%m%d-%H%M)"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "$TAG" > out/VERSION
+          mkdir -p dist
+          (cd out && zip -qr ../dist/claude-code-docs.zip docs llms.txt llms-full.txt VERSION)
+          cp out/llms-full.txt dist/llms-full.txt
+          (cd dist && sha256sum claude-code-docs.zip llms-full.txt > SHA256SUMS)
+          ls -la dist
+
+      - name: Commit content hash
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content.sha256
+          git commit -m "docs snapshot ${{ steps.build.outputs.tag }}"
+          git push
+
+      - name: Publish release
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="${{ steps.build.outputs.tag }}"
+          gh release create "$TAG" dist/* \
+            --title "Claude Code docs $TAG" \
+            --notes "Snapshot of https://code.claude.com/docs ($(find out/docs -type f | wc -l) pages)." \
+            --latest
+
+      - name: Prune old releases (keep 30)
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName -q '.[].tagName' \
+            | grep '^docs-' | tail -n +31 \
+            | xargs -r -I{} gh release delete {} --yes --cleanup-tag
