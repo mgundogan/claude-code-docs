@@ -94,9 +94,12 @@ jobs:
           TITLE="Claude Code Docs - $(date -u '+%b %-d, %Y')"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "title=$TITLE" >> "$GITHUB_OUTPUT"
-          echo "$TAG" > out/VERSION
+          # Index files and version sit next to en/ inside docs/.
+          # Added after the change check, so VERSION doesn't count as a change.
+          cp out/llms.txt out/llms-full.txt out/docs/
+          echo "$TAG" > out/docs/VERSION
           mkdir -p dist
-          (cd out && zip -qr ../dist/claude-code-docs.zip docs llms.txt llms-full.txt VERSION)
+          (cd out && zip -qr ../dist/claude-code-docs.zip docs)
           cp out/llms-full.txt dist/llms-full.txt
           (cd dist && sha256sum claude-code-docs.zip llms-full.txt > SHA256SUMS)
           ls -la dist
@@ -123,7 +126,7 @@ jobs:
           fi
           gh release create "$TAG" dist/* \
             --title "${{ steps.build.outputs.title }}" \
-            --notes "Snapshot of https://code.claude.com/docs ($(find out/docs -type f | wc -l) pages)." \
+            --notes "Snapshot of https://code.claude.com/docs ($(find out/docs -type f -name '*.md' | wc -l) pages)." \
             --latest
 
       - name: Prune old releases (keep 30)

@@ -15,12 +15,15 @@ https://github.com/mgundogan/claude-code-docs/releases/latest/download/llms-full
 https://github.com/mgundogan/claude-code-docs/releases/latest/download/SHA256SUMS
 ```
 
-`claude-code-docs.zip` contains:
+`claude-code-docs.zip` contains one `docs/` folder:
 
-- `docs/en/...` — one Markdown file per documentation page, in the upstream layout
-- `llms.txt` — the official page index
-- `llms-full.txt` — the full docs in a single file
-- `VERSION` — the release tag (`docs-YYYYMMDD`, UTC)
+```
+docs/
+  en/...          one Markdown file per documentation page, in the upstream layout
+  llms.txt        the official page index
+  llms-full.txt   the full docs in a single file
+  VERSION         the release tag (docs-YYYYMMDD, UTC)
+```
 
 Verify with `sha256sum -c SHA256SUMS` after downloading both files.
 
