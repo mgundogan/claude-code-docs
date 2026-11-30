@@ -17,7 +17,7 @@ name: Release Claude Code docs
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours
+    - cron: "17 3 * * *"   # daily at 03:17 UTC
   workflow_dispatch: {}
 
 permissions:
@@ -81,8 +81,10 @@ jobs:
         id: build
         run: |
           set -euo pipefail
-          TAG="docs-$(date -u +%Y%m%d-%H%M)"
+          TAG="docs-$(date -u +%Y%m%d)"
+          TITLE="Claude Code Docs - $(date -u '+%b %-d, %Y')"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "title=$TITLE" >> "$GITHUB_OUTPUT"
           echo "$TAG" > out/VERSION
           mkdir -p dist
           (cd out && zip -qr ../dist/claude-code-docs.zip docs llms.txt llms-full.txt VERSION)
@@ -106,8 +108,12 @@ jobs:
         run: |
           set -euo pipefail
           TAG="${{ steps.build.outputs.tag }}"
+          # A second run on the same day replaces that day's release.
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release delete "$TAG" --yes --cleanup-tag
+          fi
           gh release create "$TAG" dist/* \
-            --title "Claude Code docs $TAG" \
+            --title "${{ steps.build.outputs.title }}" \
             --notes "Snapshot of https://code.claude.com/docs ($(find out/docs -type f | wc -l) pages)." \
             --latest
 
