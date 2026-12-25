@@ -50,7 +50,7 @@ b82605d6313ebe6067663ddf3700ca29a08a027ac30c46be09d377cddf261e31  ./en/authentic
 2db471b84017e789c0cc45433d9ac973b3d9a70a29d2364300b4f3b6e1fc52cd  ./en/auto-mode-classifier-billing.md
 50b72b3191eec658e396da54019e47ee9bf75bbe0f604694a34152ba93cf3d12  ./en/auto-mode-config.md
 2b83989f23bd8359226aa86bb0ead9d76a23d5109149703b25d963122f68af8b  ./en/best-practices.md
-715a91241c6678d887ee19e581f47da8d87099bd4a96c4a20e24ced6291c92a7  ./en/champion-kit.md
+7f254d4587b80efdc592b8445f44d21e5f59f47ffe540ab8fd4390fbdde7431e  ./en/champion-kit.md
 c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54  ./en/changelog.md
 26878db0533809fa42736bcb128d173f89ea3bc0f5516ce3019fbbb580585ffe  ./en/channels-reference.md
 0d60720c05f7baf9d2ddc8f193fb6e67813ed2a6a85888e38d361e6bce2093be  ./en/channels.md
@@ -69,7 +69,7 @@ df759184fa3276c36089c43cbd493e9c0ce0c0c13fa0b4b28e32b6971213a08e  ./en/claude-pl
 46b0384eeda04b8246cdb80bc5d3dcca7780d321ef1ac785d138080f8c4ded96  ./en/claude-projects.md
 f49f04a725d1d9ca12b59a28fd687c555e034410add78aa45f44dc6bde79c6ed  ./en/claude-security.md
 2e25cac76eee16c89a7550f51680d9aa65837b32afab43fa02636d3b56ef502d  ./en/claude-ship.md
-e8263ab6688b180516772434690776ce03cccd8de1b8ac48810a49ff012d8bc5  ./en/claude-tag.md
+8e1a8fb8745cad15e54e3856d76be6ea9802d1b950aa1267bec9fedfc6a387fc  ./en/claude-tag.md
 1cd8995f16ff952780c47050d20a242683023ea50a1714f8a871d2901f31ab16  ./en/cli-reference.md
 edc00f16c27421c77eb06c0be8bae03d575f2a09ddb6404fbd7809287797837a  ./en/cloud-environments.md
 9545a26f96a9fe1ae4e5c8342704a1838b213d26ca1d3d86041e589e4704c94c  ./en/code-mode.md
@@ -183,7 +183,7 @@ e25c954ec3816e28bb23bded46975889f4e33d4f16cfa5e3639ccc376f5b85e6  ./en/pr-stewar
 5ca88cbae7803c827a57bacd051dd02b412bbddce1f45f220fe6095fe3061d02  ./en/prompt-caching.md
 56b7455173a82d01a642dc4c3cf68bf238562161c65c93c93b11d07e7bca166a  ./en/prompt-library.md
 e9e7275e522cdf9d8e1fcbd23cfcb595fbf0c6b3d30ffd06e5d81e1727315a7a  ./en/quickstart.md
-644da9a8bdc86123489ee121fb406e952f2c596355455f9e4fb7dc6f2c1a56f3  ./en/remote-control.md
+94c130bf641aefdb86e8bbce341f754c5ceefb293a675406bd931678749ffc4e  ./en/remote-control.md
 b8f980c5aae7e30c6e120b9b15023c271b5e55dc7596076d7868b51ff3d6465b  ./en/routines.md
 1b7bc98ea7da2c1a0347ac56efd9fd56e59aa471bf6b531f5f08ca6ee46b596a  ./en/sandbox-admin-config.md
 db6274a4ba7232b68d90add47b43a93914965276658cb3fe9e411b7c3b0e52a0  ./en/sandbox-environments.md
