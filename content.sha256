@@ -50,7 +50,7 @@ b82605d6313ebe6067663ddf3700ca29a08a027ac30c46be09d377cddf261e31  ./en/authentic
 2db471b84017e789c0cc45433d9ac973b3d9a70a29d2364300b4f3b6e1fc52cd  ./en/auto-mode-classifier-billing.md
 50b72b3191eec658e396da54019e47ee9bf75bbe0f604694a34152ba93cf3d12  ./en/auto-mode-config.md
 2b83989f23bd8359226aa86bb0ead9d76a23d5109149703b25d963122f68af8b  ./en/best-practices.md
-7f254d4587b80efdc592b8445f44d21e5f59f47ffe540ab8fd4390fbdde7431e  ./en/champion-kit.md
+6656769ffbd3923d5b9c9ae01940e822d907023ecab254d7ab3a88ea780efbc3  ./en/champion-kit.md
 c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54  ./en/changelog.md
 26878db0533809fa42736bcb128d173f89ea3bc0f5516ce3019fbbb580585ffe  ./en/channels-reference.md
 0d60720c05f7baf9d2ddc8f193fb6e67813ed2a6a85888e38d361e6bce2093be  ./en/channels.md
@@ -66,10 +66,10 @@ deb26d0d832413296a73a446d567cb91a8d186dc423da9ae9dd83939911a8cec  ./en/claude-co
 1446ea1ec95ec9083535976e05a2f88aef18fd1c0b9e77374be59dced4b3e866  ./en/claude-directory.md
 1ad3f16442ea2b8a982657dbbe9f47f1d94b39aff6a0f9a2e31a41e2c336a2c1  ./en/claude-models-on-google-cloud-anthropic-managed.md
 df759184fa3276c36089c43cbd493e9c0ce0c0c13fa0b4b28e32b6971213a08e  ./en/claude-platform-on-aws.md
-46b0384eeda04b8246cdb80bc5d3dcca7780d321ef1ac785d138080f8c4ded96  ./en/claude-projects.md
+b86789a3d1810f414e07f013cdad792ef353dba446226e09117c6ddd3ef239b3  ./en/claude-projects.md
 f49f04a725d1d9ca12b59a28fd687c555e034410add78aa45f44dc6bde79c6ed  ./en/claude-security.md
 2e25cac76eee16c89a7550f51680d9aa65837b32afab43fa02636d3b56ef502d  ./en/claude-ship.md
-8e1a8fb8745cad15e54e3856d76be6ea9802d1b950aa1267bec9fedfc6a387fc  ./en/claude-tag.md
+7487f8b2b2b14dd53aab07e711ec9cf7d2c1d7c5b14e441573684aced7148984  ./en/claude-tag.md
 1cd8995f16ff952780c47050d20a242683023ea50a1714f8a871d2901f31ab16  ./en/cli-reference.md
 edc00f16c27421c77eb06c0be8bae03d575f2a09ddb6404fbd7809287797837a  ./en/cloud-environments.md
 9545a26f96a9fe1ae4e5c8342704a1838b213d26ca1d3d86041e589e4704c94c  ./en/code-mode.md
@@ -98,7 +98,7 @@ caff04dff8f8494b2e8aa87e6926acaf226983d73bdc3eabfb2b898b44e49eaa  ./en/desktop-s
 03274a1b1c1fe5636b23832e779af1e3476a9a23992c76f01d77e45ec0ad7953  ./en/desktop-ssh-troubleshooting.md
 f36b096ce69857bbeed7b00775b2e9874a7e6213c5cd05c67dd2e964691149c9  ./en/desktop-ssh.md
 d4d7ed2c5af0eb3157de6b90f3a413a3a65913c895b20ec29e56021e1db27b3a  ./en/desktop-wsl.md
-b851be465661cedd79547df13af60e03a32a8746cf13ca15f26d13183486d0cf  ./en/desktop.md
+f0df1f0949e307eaf51aea640ceada23b95a2b5ccb860e6fdb620d0db458644a  ./en/desktop.md
 53498f80abecbf52d4f3aafff1d66c6912e6f14afc12a8834f3bc849f35135d8  ./en/devcontainer.md
 3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753  ./en/env-vars.md
 d387719f4413e114f5cb1bd76ce8af821b86c3468e12169c00dabcd229cd4f98  ./en/errors.md
@@ -129,10 +129,10 @@ f38ddeb699791c83c7091c0c54dbe1afcd3718182a5257cde9fe9beea85a3c02  ./en/jetbrains
 239ae493ebabc4eb46c185e0e918d6c9c825df090cc62cd8aecc6f23fe0066d8  ./en/llm-gateway-protocol.md
 d5974e8a82c75292f895a3a1314a04ed1073cc7fab7a0a3866eeb0e380bce513  ./en/llm-gateway-rollout.md
 484612cd63b2ee021f07c6488f926bab9609cce4f62a95901942158bae4c01b2  ./en/llm-gateway.md
-3eee72342c72a53186a73622ba43e1949c7ba0e9fbdd7ced614445e1455100ba  ./en/managed-mcp.md
-0f5071a2583c52044306e9afd567340e4d9642396fe08106455844e01fd386db  ./en/managed-settings.md
+12bab2256bbc713e223d36f5c12f16b114c9dbfee8ad567fc2ea84411ffd1cf5  ./en/managed-mcp.md
+4e1e48c6dc4d241f7b54c10c29d2862f569c3eb7638ab3b5fe0cdf1c6e5733ec  ./en/managed-settings.md
 720191803c169e446125d157f92449a2ce287e611a9751aca954dfe4d6c44b29  ./en/mcp-quickstart.md
-b751131fc9e1525de33a9a43650be09287921fac8bdfd8e2822cc798e30fc758  ./en/mcp.md
+e869d13dce63974445ddff3eefee2d209be0fddb4ee67c5751669cd93d633af9  ./en/mcp.md
 c2346ef5fafe7e7c6a7db4b319ca75dbdd0ef120f1a3e399211bd32c90a7bd1f  ./en/memory.md
 e9392694725865c12ad075bf633d1b70ac06f440f6af9521d2a27afae39c8d58  ./en/microsoft-foundry.md
 38216eb8f2b5794d66f2fcff192032b7e149537e767bf2249f16712b63008761  ./en/mobile.md
@@ -142,7 +142,7 @@ d109b6ae5da106d2f77f86724f5dd1b586c99bd7486c2c13dfbc9de929d578f6  ./en/network-c
 4bbebc2133dfb7fa3bdabbb917ccfa61d23b9ca0d157ab259690b00c785e1c80  ./en/output-styles.md
 dc2068ffd6050d8306c7d257538b57245014027f2141d88b7b282a077bbea808  ./en/overview.md
 dd6ba78066cd9bb9ca14683400f95b7a14fc1e6bab04239f946bdd8e16f18632  ./en/permission-modes.md
-7a09d826de9e800e314912667c608cf29618318142df09a105090c8c94d394f4  ./en/permissions.md
+afe72b0b3de31b4a1c280de81ca751928a5b71040539f891e12b99fd29ce5c3c  ./en/permissions.md
 49cd0052a0ba68f4f1f53c6ddd14667d3b8ab025ed28cfcf10883ee929af1024  ./en/platforms.md
 5655adc20e58233ba7ab9466596f1a8fa6c5c9725ed92c9f7f0ab0c1e4218359  ./en/plugin-evals.md
 afeca3b274e23754b1914136a80527b0a602927b6ac03025269cca3610233ded  ./en/plugins/anthropic-marketplaces.md
@@ -155,7 +155,7 @@ a2e0f64dabb13d4bac447acfb851b98ea8cb00bc2c4a1abc46cc8e34269ffe2b  ./en/plugins/c
 5a7de105a4a22b24586ebd3e1c967625c4431fef7ea4e89090cf773cbcbc3a42  ./en/plugins/dependencies.md
 92692b15d1a6da2ee10f237a648070e7022bfccd4235b3cfd09944f95c5fd82c  ./en/plugins/host-marketplace.md
 320a3181ee46f00b286f4a110bcb6c4bee383d3e7eebcc18c9a7888d2dc62b7f  ./en/plugins/install.md
-fd26613050d2061aea0e946169e2c718e39173e48589a41803dd104fc6f54095  ./en/plugins/loading.md
+cb768bc08710a36d717b9a207f484661e00c21b07a74523f8e82b39ceddda8d1  ./en/plugins/loading.md
 498164f808f09889350f9ee80147357c6a21a23d74be58c252045aadce7e0dd2  ./en/plugins/manifest-reference.md
 e8400d2bef0cea9c16c695a5fd36bc09e36057b200e369fe40405e005b709296  ./en/plugins/marketplace-reference.md
 cf317b8e3b12c558065ff4a08c5f1cecdde3c074ce01dc1b6031686c00de64bc  ./en/plugins/measure.md
@@ -209,7 +209,7 @@ aff3f90fb19d57d85272eb817b4c9adbc1f56a9cc34ee0c7bc407bbaf8e04202  ./en/self-host
 54ff8a39b33bebabc5ab08731cf1473402275cc449b2d4fafc77573c79154028  ./en/self-hosted-environments-reference.md
 d9b8584dc3d4866693486f1ced8a94aeccca0c7e06c13a3b0d279bd1c78e7eab  ./en/self-hosted-environments-testing.md
 d69672d04ff20d7b5e6011ff00724c167aae96ba9753e91021725c6df00ae0a5  ./en/self-hosted-environments.md
-179cc586df8e085af4ae87e80bf71f5c1b942d70edace78b3ef2a9fc6213e254  ./en/server-managed-settings.md
+f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d  ./en/server-managed-settings.md
 1ec35747015850f94a7361f2efb6bb5f5ce6a098359fe9e5b40c1dab5ad82181  ./en/sessions.md
 46b6fd19738ab0784762d2d420fd1dd5dc8c470c155c981e20ea956683dd59d2  ./en/settings-example.md
 d514f0e6c59acbd585257dea7c2b809d0426f0922948b0db282b0356137bd0dd  ./en/settings-reference.md
@@ -234,5 +234,5 @@ ded22f2aff279cdb1d26f175b2eea65983ddd344c7205dcb30caf636d03587fc  ./en/vs-code-s
 e10cac656ac7292452849f98753d3004e833c13a5b9e265e1022e7674511e704  ./en/vs-code.md
 281d7c35a2ec04b79a62de6239b4943a183f6a782be42e9a369c988d2befc0a8  ./en/web-quickstart.md
 70f335ae24dcfbc43e61056124026b66d9a69edf20a26b6e9cd53b36492ff5cb  ./en/workflows.md
-3bef217d7ea8afea89b620e9a1596145e6e65c1dc355fe113db0b6e5b653e1d3  ./en/worktrees.md
+0282e01c119ea80e78dcf582d0bff8f3be387e587dc0e72d1b577588986d43bc  ./en/worktrees.md
 77ef3be710d0f53232d74b3ce673d4fc815e113c8dc81b72a2dd9c699defa63b  ./en/zero-data-retention.md
