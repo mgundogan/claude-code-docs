@@ -69,7 +69,7 @@ df759184fa3276c36089c43cbd493e9c0ce0c0c13fa0b4b28e32b6971213a08e  ./en/claude-pl
 a444e1b6a6c006d142b52c3d7b5cfec1b0353d173b5970c2c753775b09e193af  ./en/claude-projects.md
 4108611567745970ce7434c019204bb1660eecd7f035a65d36004f559ce8f4ed  ./en/claude-security.md
 18549cd8f48905ccd3c671ef0938e577da5c299361540f11c06965b21e371ec3  ./en/claude-ship.md
-b8caf9812b34857bfc4cb03e2114ff3420ceb17e49a232763e69bdbcecbe24a1  ./en/claude-tag.md
+661c33cc24dfeec87aa02e1d9c065ec7a20b2b77da0b9d7299632c429dda2d6e  ./en/claude-tag.md
 24ce5ce301fa2fa60aff9244d6ace7e6641375289a2c2a9a164441bf8d47e6c7  ./en/cli-reference.md
 a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213  ./en/cloud-environments.md
 68e697884be60602c040d0d30e7ff9778c0fa937a794412cdc020ade54329401  ./en/code-mode.md
@@ -90,7 +90,7 @@ fda98ee100efb56e5eb5b567ccf7532710cc8bf1635aacbc1dc6938ac2532c7f  ./en/costs.md
 83a56f780b7e5a88d3aba710b641793136ef36e77bc371eee974a74ce4c4f3a9  ./en/data-usage.md
 9546200455d9f25f43e46b753d836443019724c9906429fba4371d37accb9959  ./en/debug-your-config.md
 99d680dd8d02e9d947bf3fc4a58f664dbb6aa668e2d79a41c095f0fc527528a7  ./en/deep-links.md
-0bdcb1e6e9dcacd612d22667d80d519c6a38fba30d0e052506b555e490f77627  ./en/desktop-ios-simulator.md
+ff8b868b66ffe9946cab519c70b226fa3e3a6df7a09bf0dac756c1d357b44c86  ./en/desktop-ios-simulator.md
 89ac5f6bcd3796625be2aeb4f9f8f84e96247843bca164911b4dbde5aedbca97  ./en/desktop-linux.md
 f921b857e15e3587a4859bd8106faf29ddc8516de788562c61528cc855d20c72  ./en/desktop-quickstart.md
 533fa30ead524d8a461c567ffb427e30b024c31d1e1333e5ca9347ed4d104bc3  ./en/desktop-scheduled-tasks.md
@@ -185,7 +185,7 @@ ac56c8a81f17fd8a1fec06e0da78cf35e3691bbfda955e1dee173550e8f79ca9  ./en/prompt-ca
 e9e7275e522cdf9d8e1fcbd23cfcb595fbf0c6b3d30ffd06e5d81e1727315a7a  ./en/quickstart.md
 165c9d1f012339ae029aa82bcb2d88b81aefea7c62911338ee2cd0e2f4e391e8  ./en/remote-control.md
 00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a  ./en/routines.md
-1b7bc98ea7da2c1a0347ac56efd9fd56e59aa471bf6b531f5f08ca6ee46b596a  ./en/sandbox-admin-config.md
+8faa94ece801746f7f49a3e2cad540dad1b240b7434dfcfa71b13ac4c021c6fc  ./en/sandbox-admin-config.md
 2e772f0db10011c95e288f808d7254c8c209bb9226dc7b47036418cdb32f7b42  ./en/sandbox-environments.md
 08344f91d0cff4d5864bc01bb98b5fc5c8da50a55b0fda3168f3e4fabc0db16e  ./en/sandbox-reference.md
 893902c3ec27dd64d06b22a23701e3252d9456ba47ee8148b50b523d03c71743  ./en/sandbox-setup.md
@@ -212,7 +212,7 @@ d69672d04ff20d7b5e6011ff00724c167aae96ba9753e91021725c6df00ae0a5  ./en/self-host
 f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d  ./en/server-managed-settings.md
 18ebb4fcaa0c6577e5534f99b8ae4a73668970b1d7d505656c30322d0a5c87a4  ./en/sessions.md
 46b6fd19738ab0784762d2d420fd1dd5dc8c470c155c981e20ea956683dd59d2  ./en/settings-example.md
-004163a3213075be9f8140c1526a6145fde6de78d563873ad78846dee8637cbf  ./en/settings-reference.md
+dfa75c4ae85f5602f397cfabc2d9370905f453160bcbab7f41bcd814d204773a  ./en/settings-reference.md
 0f94eb4bb232af7a56e53e1cdc85a41a3bb6ab0d2178c7e2c778029b9ade8720  ./en/settings.md
 27912328f396f40670d0c76b7f5a618986fd7777a4adef797c40c2166282e5c4  ./en/setup.md
 05860d773deed3c9423b8b9e202c4d088bea67e1d07abb1060b30ad7fad220e5  ./en/share-sessions.md
