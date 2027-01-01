@@ -50,7 +50,7 @@ f1809e28a4777639072c76f138bcab54ff33dd31fa99514edbcafab105a2c678  ./en/artifacts
 2db471b84017e789c0cc45433d9ac973b3d9a70a29d2364300b4f3b6e1fc52cd  ./en/auto-mode-classifier-billing.md
 f8ad68f2d93184bfeb5df12001126e8347f69c66c58a676bf9fd1573ab161630  ./en/auto-mode-config.md
 e2bcb8d2a6a30d6722ec4d7dd8b1862b8eeb8e77bd847c0afd97aa3a62b6f1eb  ./en/best-practices.md
-b57aea37bf9e16827d95359452883d26beec1d0763611fb2796a3630c04682bb  ./en/champion-kit.md
+2c8ad390aab591b5ae7d394c0a6dec628ea071e9ce626136a7edb73eface5031  ./en/champion-kit.md
 c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54  ./en/changelog.md
 74d82b47be1b91cd512b54de82aead949f1973d09a04e64d15803aea99f07a02  ./en/channels-reference.md
 1b407e10558d62d3d892e7dfd95c60f4a5c97a3ea06ec1296c05b2c9378a45b9  ./en/channels.md
@@ -69,7 +69,7 @@ df759184fa3276c36089c43cbd493e9c0ce0c0c13fa0b4b28e32b6971213a08e  ./en/claude-pl
 a444e1b6a6c006d142b52c3d7b5cfec1b0353d173b5970c2c753775b09e193af  ./en/claude-projects.md
 4108611567745970ce7434c019204bb1660eecd7f035a65d36004f559ce8f4ed  ./en/claude-security.md
 18549cd8f48905ccd3c671ef0938e577da5c299361540f11c06965b21e371ec3  ./en/claude-ship.md
-3d6253fef69ababb775801749a2f9e960c3f58bf54c4d5a1af5766d270e17739  ./en/claude-tag.md
+f0529e2f56da3837982fe0e92cd7b48f80e2a3dba5b688ff537ffb157fa99670  ./en/claude-tag.md
 24ce5ce301fa2fa60aff9244d6ace7e6641375289a2c2a9a164441bf8d47e6c7  ./en/cli-reference.md
 a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213  ./en/cloud-environments.md
 68e697884be60602c040d0d30e7ff9778c0fa937a794412cdc020ade54329401  ./en/code-mode.md
