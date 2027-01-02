@@ -45,12 +45,12 @@ ae4ba69f868dfd76d179ae4279d76d970e3991e720356c2e5106a97e91d02d57  ./en/approvals
 ab8012f6b1a8ff6a5fa8d01b199b4f2d4948d8a20f6d98b52e00da2a9865204d  ./en/approvals-setup.md
 52f600daa2b6cc87d368c44434b0a1e19281292068ae511f62c0e1e5a00b425b  ./en/approvals-troubleshooting.md
 a3ec577ef7c2f9e4f1033c41ad21e090cd4b08b6c8005ff1578f1bd3fa9685bf  ./en/approvals.md
-f1809e28a4777639072c76f138bcab54ff33dd31fa99514edbcafab105a2c678  ./en/artifacts.md
+ac83e6e93f49a1d36832f1117d72db3126c7d465f44168a12b783912c85ea8f5  ./en/artifacts.md
 50e5a226339d97518ad0d91ca8455d8fb8fa517ced4c74bbab7578320c9d7f22  ./en/authentication.md
 2db471b84017e789c0cc45433d9ac973b3d9a70a29d2364300b4f3b6e1fc52cd  ./en/auto-mode-classifier-billing.md
 f8ad68f2d93184bfeb5df12001126e8347f69c66c58a676bf9fd1573ab161630  ./en/auto-mode-config.md
 e2bcb8d2a6a30d6722ec4d7dd8b1862b8eeb8e77bd847c0afd97aa3a62b6f1eb  ./en/best-practices.md
-2c8ad390aab591b5ae7d394c0a6dec628ea071e9ce626136a7edb73eface5031  ./en/champion-kit.md
+30defe70ca6d56219f3f65610a48a0a12868b12917364820afd5aa690e41891c  ./en/champion-kit.md
 c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54  ./en/changelog.md
 74d82b47be1b91cd512b54de82aead949f1973d09a04e64d15803aea99f07a02  ./en/channels-reference.md
 1b407e10558d62d3d892e7dfd95c60f4a5c97a3ea06ec1296c05b2c9378a45b9  ./en/channels.md
@@ -69,7 +69,7 @@ df759184fa3276c36089c43cbd493e9c0ce0c0c13fa0b4b28e32b6971213a08e  ./en/claude-pl
 a444e1b6a6c006d142b52c3d7b5cfec1b0353d173b5970c2c753775b09e193af  ./en/claude-projects.md
 4108611567745970ce7434c019204bb1660eecd7f035a65d36004f559ce8f4ed  ./en/claude-security.md
 18549cd8f48905ccd3c671ef0938e577da5c299361540f11c06965b21e371ec3  ./en/claude-ship.md
-f0529e2f56da3837982fe0e92cd7b48f80e2a3dba5b688ff537ffb157fa99670  ./en/claude-tag.md
+da90cae06c9b0a9c2221415916019d33b47e8ae025bceb2c96555922420acab2  ./en/claude-tag.md
 24ce5ce301fa2fa60aff9244d6ace7e6641375289a2c2a9a164441bf8d47e6c7  ./en/cli-reference.md
 a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213  ./en/cloud-environments.md
 68e697884be60602c040d0d30e7ff9778c0fa937a794412cdc020ade54329401  ./en/code-mode.md
@@ -77,7 +77,7 @@ a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213  ./en/cloud-env
 7df8d4c0ad501daa52748704f51074aa9ec91a582d876aad951e4249aad1903d  ./en/code-review-customize.md
 20a30d05db00e53f5a40c5abc9ff98eb4639c8a816b3fdd3b72925f7b88a3643  ./en/code-review-local.md
 e5f89c79d6fc3f642c026e42a1615f1582460d882d457a0e585b59216b99e52d  ./en/code-review-pull-requests.md
-871a2cdc8f80ed2cc283b26b0db312fa699f9f0cd2cdeb78f98ca2dfb62fe619  ./en/code-review-setup.md
+bb1a4d4c60507fdc96fa702c686d8d091a238c00593d446e9dbd0887bb295e05  ./en/code-review-setup.md
 a2a4246bfee9aa3b417e5f0f8ba649e4eb03927d905d999a63c41008cb02c884  ./en/code-review-troubleshooting.md
 4f874ba7b8ab08683f1b131c7cbe3923557476c152ebde3a3e72b33c8456aafc  ./en/code-review.md
 f4678db273bc94fcd34b3c1f172f1d1c21f96dc712483891141784f8fe8305d6  ./en/commands.md
@@ -101,7 +101,7 @@ d4d7ed2c5af0eb3157de6b90f3a413a3a65913c895b20ec29e56021e1db27b3a  ./en/desktop-w
 62800377540a264ff9b74684c87e361a8b0db8349a738bce240d3a5346bfebcc  ./en/desktop.md
 53498f80abecbf52d4f3aafff1d66c6912e6f14afc12a8834f3bc849f35135d8  ./en/devcontainer.md
 0c1b0b0c43fa267d9df51f4c1f6ca9d2564f1aff063d41355f746f14fc0753b6  ./en/env-vars.md
-e85700eb558414205a416345046b48d1b6fdc56dca02d68ec5544a8f9ca000f8  ./en/errors.md
+137c712bef8af309ee5ec1d5961a4be73340feeec9141e2ad96c78117d3e4606  ./en/errors.md
 eebce2ea135dc167f6babd67859c2cbc51c84a34b37c24eae07e6da93ab9dac6  ./en/eval-builder.md
 08af6b58530a8e3b400b7865c0faf5591844d6707e60a61da83693afd884a8a9  ./en/fast-mode.md
 ccc1be9fb49c36d85918f32fe6f8055a553c4771977e6ca912f1c74890bc8177  ./en/feature-availability.md
@@ -175,7 +175,7 @@ ca598b6706db0bcf094c4782cc756aca7a08964fc2142e433ae37c5258109669  ./en/plugins/p
 ccc804d6a98efc7169a699f83cbe9e955d570fe079e5968f95323713d05dad85  ./en/plugins/relevance.md
 0d40045d2a580e0b6e76c9cbaba07190342b225a01f56a4e6f4553460a4cabc1  ./en/plugins/security.md
 8e06bc4c3c98a8b187015004c7b7f2b3ff760f2afed6b3a903cb216e07edcdc2  ./en/plugins/troubleshooting.md
-e4cbb2067e00a56a37c8e3626b80778784afc68c96079af93bb6de77ffd598f2  ./en/pr-steward-pull-requests.md
+dde87d93a7ae5aae89c3973a3381663a62ddcc3f85d09eb9650c783a9f1e020a  ./en/pr-steward-pull-requests.md
 45029ca0971299eef5bac89ebfc2d50f0f8359e378a8deb1932e347b91e40f87  ./en/pr-steward-security.md
 2a7ea8d01d0a17e1f0294890781ac6fd745f9fba8be9b902f5abae25d30a310b  ./en/pr-steward-setup.md
 68edd2c52263373eb3332df01844d0744adf2c984335517fd940e3509be90e28  ./en/pr-steward-troubleshooting.md
@@ -209,7 +209,7 @@ aff3f90fb19d57d85272eb817b4c9adbc1f56a9cc34ee0c7bc407bbaf8e04202  ./en/self-host
 54ff8a39b33bebabc5ab08731cf1473402275cc449b2d4fafc77573c79154028  ./en/self-hosted-environments-reference.md
 d9b8584dc3d4866693486f1ced8a94aeccca0c7e06c13a3b0d279bd1c78e7eab  ./en/self-hosted-environments-testing.md
 d69672d04ff20d7b5e6011ff00724c167aae96ba9753e91021725c6df00ae0a5  ./en/self-hosted-environments.md
-f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d  ./en/server-managed-settings.md
+39f7df7986d20947b7d158fecb5ae5034ce1799f6d17f3e2736735f36c3ae3c5  ./en/server-managed-settings.md
 18ebb4fcaa0c6577e5534f99b8ae4a73668970b1d7d505656c30322d0a5c87a4  ./en/sessions.md
 46b6fd19738ab0784762d2d420fd1dd5dc8c470c155c981e20ea956683dd59d2  ./en/settings-example.md
 dfa75c4ae85f5602f397cfabc2d9370905f453160bcbab7f41bcd814d204773a  ./en/settings-reference.md
@@ -232,7 +232,7 @@ a91029f6aa5f64c176d3ccb12e102c7aaa6345ec68cbb341ac7f9605e83fb697  ./en/voice-dic
 ded22f2aff279cdb1d26f175b2eea65983ddd344c7205dcb30caf636d03587fc  ./en/vs-code-settings.md
 16d24e808dfeaf3fdb9dcfcd2c060fb83b3fd9e524d6e7c53c15cbb7242ce226  ./en/vs-code-troubleshooting.md
 571f24d3ba2d5125799e646419e2568cdc8bd1fc7e7f32e478c7049f20fe52b1  ./en/vs-code.md
-281d7c35a2ec04b79a62de6239b4943a183f6a782be42e9a369c988d2befc0a8  ./en/web-quickstart.md
+bdf68fd52a54ab57030bab9819d0d05a96407c8f7226a1956a5ca998dc2c2edb  ./en/web-quickstart.md
 3fb0d1273491b36fe009c7c92abcb7b0e374a655fac741ca342f30af4a4fb58d  ./en/workflows.md
 7f7fc04b823af0f0e282aa061d0633b5fe0a0fe9551b58bbf5d97e947eb9fb06  ./en/worktrees.md
 77ef3be710d0f53232d74b3ce673d4fc815e113c8dc81b72a2dd9c699defa63b  ./en/zero-data-retention.md
